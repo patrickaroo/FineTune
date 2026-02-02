@@ -51,6 +51,8 @@ brew install --cask finetune
 
 **Manual** — [Download latest release](https://github.com/ronitsingh10/FineTune/releases/latest)
 
+after install FineTune is accessed from the taskbar
+
 ## Why FineTune?
 
 macOS has no built-in per-app volume control. Your music is too loud while a podcast is too quiet. FineTune fixes that:
